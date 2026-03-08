@@ -2,7 +2,7 @@
 
 Dashboard interactivo del corpus de traducciones del chino al español y catalán publicadas en España desde 1592 hasta 2021.
 
-**→ [Ver dashboard en vivo](#)** *(link después del deploy)*
+**→ [Ver dashboard en vivo](https://libros-china-dashboard-rainvare.streamlit.app/)** 
 
 ---
 
